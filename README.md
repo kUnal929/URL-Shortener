@@ -63,7 +63,7 @@ Url Shortner/
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/kUnal929/URL-Shortener.git
    cd "Url Shortner - Copy"
    ```
 
